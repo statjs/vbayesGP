@@ -12,10 +12,10 @@
 - From the files in this repository (the source tarball works on every platform; the binaries need no compiler):
 
     ### macOS (arm64), R 4.5
-    install.packages("https://github.com/statjs/vbayesGP/raw/main/vbayesGP_1.5.3.tgz", repos = NULL)
+    install.packages("https://github.com/statjs/vbayesGP/raw/main/vbayesGP_1.5.5.tgz", repos = NULL)
     ### Windows
-    install.packages("https://github.com/statjs/vbayesGP/raw/main/vbayesGP_1.5.3.zip", repos = NULL)
+    install.packages("https://github.com/statjs/vbayesGP/raw/main/vbayesGP_1.5.5.zip", repos = NULL)
 
 ## Documentation:
 - Getting started (vignette): https://statjs.github.io/vbayesGP/vbayesGP-1.5.3-vignette.html
-- Reference manual: [vbayesGP-1.5.3-manual.pdf](vbayesGP-1.5.3-manual.pdf)
+- Reference manual: [vbayesGP-1.5.5-manual.pdf](vbayesGP-1.5.5-manual.pdf)

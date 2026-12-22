@@ -17,5 +17,5 @@
     install.packages("https://github.com/statjs/vbayesGP/raw/main/vbayesGP_1.5.5.zip", repos = NULL)
 
 ## Documentation:
-- Getting started (vignette): https://statjs.github.io/vbayesGP/vbayesGP-1.5.3-vignette.html
+- Getting started (vignette): https://statjs.github.io/vbayesGP/vbayesGP-1.5.5-vignette.html
 - Reference manual: [vbayesGP-1.5.5-manual.pdf](vbayesGP-1.5.5-manual.pdf)
